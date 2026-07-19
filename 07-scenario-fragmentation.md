@@ -1,4 +1,4 @@
-# 7. Scénario D — La fragmentation
+# 7. Scénario D. La fragmentation
 
 > **En une phrase.** Un ou plusieurs points de bascule cèdent, la mondialisation se défait, et le monde se recompose en territoires qui doivent réapprendre à survivre par eux-mêmes. Ni effondrement total ni adaptation ordonnée : une résilience forcée, inégale, parfois féroce, parfois inventive.
 

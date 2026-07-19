@@ -30,7 +30,7 @@ Le tronc commun n'est pas qu'une projection : il est déjà partiellement visibl
 - **Le moustique tigre est installé dans 81 départements**, et la dengue autochtone a fait son premier foyer francilien en 2023 à Limeil-Brévannes ([ARS Île-de-France](https://www.iledefrance.ars.sante.fr/moustique-tigre-lile-de-france-en-vigilance-active)). Le tropical est déjà là.
 - **Les fruitiers migrent** : agrumes japonais plantés en Bretagne, oliviers et amandiers remontant vers le nord, blé français en plateau de rendement depuis 1996 (chapitre 1).
 
-Ces faits ne penchent d'aucun côté : ils sont le décor partagé. Ce qui diffère d'un scénario à l'autre, c'est ce qu'on en fait après 2050 — laisser filer, fuir en avant dans la technologie, concentrer le pouvoir, subir la fragmentation, ou bifurquer. Les cinq chapitres qui suivent partent tous de ce même sol de 2050, et divergent ensuite.
+Ces faits ne penchent d'aucun côté : ils sont le décor partagé. Ce qui diffère d'un scénario à l'autre, c'est ce qu'on en fait après 2050 : laisser filer, fuir en avant dans la technologie, concentrer le pouvoir, subir la fragmentation, ou bifurquer. Les cinq chapitres qui suivent partent tous de ce même sol de 2050, et divergent ensuite.
 
 ## Une note sur la méthode des scénarios
 

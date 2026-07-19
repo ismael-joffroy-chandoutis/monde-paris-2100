@@ -1,4 +1,4 @@
-# 5. Scénario B — L'accélération fossile
+# 5. Scénario B. L'accélération fossile
 
 > **En une phrase.** Le récit carbo-fossile et le techno-solutionnisme l'emportent franchement : on continue de brûler, on parie que la technologie réparera, et on atteint +4 °C ou plus. C'est le scénario SSP5, la fuite en avant assumée.
 

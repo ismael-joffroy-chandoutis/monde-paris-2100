@@ -1,4 +1,4 @@
-# 4. Scénario A — La continuité dégradée
+# 4. Scénario A. La continuité dégradée
 
 > **En une phrase.** Le monde ne s'effondre pas et ne bifurque pas : il s'adapte au coup par coup, plus chaud, plus inégal, plus climatisé, autour de +3 °C. C'est la victoire du récit carbo-fossile tempéré par un techno-solutionnisme de rattrapage. Le plus probable si l'on prolonge les tendances de 2026.
 
@@ -28,7 +28,7 @@ Le statut reste largement indexé sur l'argent, mais son contenu a glissé. Ce q
 
 ## L'IA dans ce monde
 
-L'IA est un pharmakon dont on a surtout consommé le poison : puissante, omniprésente, elle a accéléré la concentration des richesses et l'automatisation, sans qu'un « soin » collectif de ses usages n'ait vraiment eu lieu ([sur le pharmakon, Stiegler / Alombert](https://arsindustrialis.org/pharmakon)). Elle a aussi rendu des services réels : la prévision météo et climatique par IA a sauvé des vies en canicule et en crue ([ECMWF AIFS](https://www.ecmwf.int)). Regarder un film, en 2100 dans ce monde, c'est le plus souvent recevoir un flux génératif personnalisé, recalculé à chaque vue, énergivore : l'effet rebond triomphant, la combustion continue de l'image ([sur la vidéo générative et Jevons, rapport interne](https://mappingignorance.org/2025/10/13/sora-2-and-the-environmental-impact-of-openai/)).
+L'IA est un pharmakon dont on a surtout consommé le poison : puissante, omniprésente, elle a accéléré la concentration des richesses et l'automatisation, sans qu'un « soin » collectif de ses usages n'ait vraiment eu lieu ([sur le pharmakon, Stiegler / Alombert](https://arsindustrialis.org/pharmakon)). Elle a aussi rendu des services réels : la prévision météo et climatique par IA a sauvé des vies en canicule et en crue ([ECMWF AIFS](https://www.ecmwf.int)). Regarder un film, en 2100 dans ce monde, c'est le plus souvent recevoir un flux génératif personnalisé, recalculé à chaque vue, énergivore : l'effet rebond triomphant, la combustion continue de l'image ([sur la vidéo générative et le paradoxe de Jevons](https://mappingignorance.org/2025/10/13/sora-2-and-the-environmental-impact-of-openai/)).
 
 ## Ce qu'en disent les experts
 
