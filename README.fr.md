@@ -2,6 +2,8 @@
 
 # Monde et Paris en 2100
 
+![Paris en 2100, scénario de bifurcation juste](images/paris-05-bifurcation.png)
+
 **Cinq scénarios prospectifs, du subi au choisi. Ce que disent les scientifiques, ce que craignent les fictions, et un futur qui donne envie.**
 
 Une projection documentée du monde et de deux villes-symboles (Paris, la canicule ; Miami, la montée des eaux) à l'horizon 2100. Pas une prédiction : une carte de futurs possibles, adossée aux données les plus récentes du climat, de la démographie, de l'économie, et aux points de vue d'experts (climatologues, agroclimatologues, hydrologues, ingénieurs, urbanistes), avec leurs désaccords.
@@ -32,6 +34,33 @@ Le document va délibérément du plus sombre au plus désirable, parce qu'il es
 - **La température se stabilise dès qu'on cesse d'émettre.** Pas de réchauffement « dans les tuyaux » pour des siècles : il n'est jamais trop tard.
 - **Avant 2050, les scénarios divergent à peine.** L'adaptation est obligatoire pour tous ; c'est l'après qui se choisit.
 - **La montée des mers est engagée pour des siècles.** C'est le seul grand système qu'arrêter d'émettre ne rembobine pas.
+
+## Galerie
+
+Vues générées des cinq scénarios, pour Paris et Miami (les images illustrent les futurs, elles ne les prédisent pas).
+
+**Paris**
+
+| | |
+|---|---|
+| ![Paris, continuité dégradée](images/paris-01-continuite.png) Continuité dégradée | ![Paris, accélération fossile](images/paris-02-acceleration.png) Accélération fossile |
+| ![Paris, techno-féodalisme](images/paris-03-technofeodal.png) Techno-féodalisme | ![Paris, fragmentation](images/paris-04-fragmentation.png) Fragmentation |
+| ![Paris, bifurcation juste](images/paris-05-bifurcation.png) Bifurcation juste | ![Seine baignable](images/paris-06-seine-baignade.png) La Seine rendue au corps |
+| ![Périphérique clairière](images/paris-07-periph-clairiere.png) Le périphérique devenu clairière | ![Seine à l'étiage](images/transversale-seine-etiage.png) La Seine à l'étiage |
+
+**Miami**
+
+| | |
+|---|---|
+| ![Miami, continuité](images/miami-01-continuite.png) Continuité, à bout de pompes | ![Miami, accélération](images/miami-02-acceleration.png) La ville qui se dissout |
+| ![Miami, techno-féodalisme](images/miami-03-technofeodal.png) L'adaptation privatisée | ![Chickee des Everglades](images/miami-04-chickee.png) L'habitat amphibie |
+| ![Miami amphibie](images/miami-05-amphibie.png) La ville amphibie organisée | ![Mangroves](images/miami-06-mangrove.png) La mangrove, digue vivante |
+
+**Le basculement du vivant**
+
+| | |
+|---|---|
+| ![Oliviers en Île-de-France](images/transversale-oliviers-perche.png) Oliviers et amandiers dans le Bassin parisien | ![Ferme agroécologique](images/transversale-ferme-agroecolo.png) La ferme francilienne d'après le productivisme |
 
 ## Méthode
 

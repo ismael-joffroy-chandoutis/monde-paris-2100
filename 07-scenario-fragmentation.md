@@ -1,5 +1,7 @@
 # 7. Scénario D. La fragmentation
 
+![Everglades 2100, habitat amphibie](images/miami-04-chickee.png)
+
 > **En une phrase.** Un ou plusieurs points de bascule cèdent, la mondialisation se défait, et le monde se recompose en territoires qui doivent réapprendre à survivre par eux-mêmes. Ni effondrement total ni adaptation ordonnée : une résilience forcée, inégale, parfois féroce, parfois inventive.
 
 ## Vers 2050
@@ -32,4 +34,4 @@ L'IA n'a pas disparu, mais elle a cessé d'être le centre. Là où elle survit,
 
 ## Ce qu'en disent les experts
 
-C'est le scénario que les climatologues ne peuvent pas exclure : à +3 °C ou plus, le risque de bascules en cascade est réel, et une seule (l'AMOC, l'Amazonie) suffirait à le déclencher. Son degré de sévérité dépend entièrement de ce qui cède et de quand. Les collapsologues (Pablo Servigne) le tiennent pour probable et plaident pour s'y préparer ; leurs critiques leur reprochent un déterminisme qui néglige la capacité d'adaptation des sociétés ([The Conversation, sur la collapsologie](https://theconversation.com/pour-une-etude-critique-de-la-collapsologie-154087)). Ce chapitre tient les deux bouts : la fragmentation n'est pas une fatalité, mais elle n'est pas une fiction non plus, et la meilleure assurance contre elle (des capacités locales restaurées) est précisément ce qui fait la force du dernier scénario.
+C'est le scénario que les climatologues ne peuvent pas exclure : à +3 °C ou plus, le risque de bascules en cascade est réel, et une seule (l'AMOC, l'Amazonie) suffirait à le déclencher. Son degré de sévérité dépend entièrement de ce qui cède et de quand. Les collapsologues (Pablo Servigne) le tiennent pour probable et plaident pour s'y préparer ; leurs critiques leur reprochent un déterminisme qui néglige la capacité d'adaptation des sociétés ([The Conversation, sur la collapsologie](https://theconversation.com/pour-une-etude-critique-de-la-collapsologie-154087)). Ce chapitre tient les deux bouts : la fragmentation reste évitable, mais elle a assez de fondement physique pour qu'on la prenne au sérieux, et la meilleure assurance contre elle (des capacités locales restaurées) est précisément ce qui fait la force du dernier scénario.

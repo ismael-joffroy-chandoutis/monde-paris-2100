@@ -1,5 +1,7 @@
 # 6. Scénario C. Le techno-féodalisme
 
+![Paris 2100, techno-féodalisme](images/paris-03-technofeodal.png)
+
 > **En une phrase.** Le climat est plus ou moins stabilisé par la technologie, mais au prix d'une concentration inédite du pouvoir : quelques plateformes possèdent l'infrastructure de la vie, et l'humanité, dépendante, y paie une rente permanente. On respire, mais on n'est plus libre.
 
 ## Vers 2050

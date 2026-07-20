@@ -1,5 +1,7 @@
 # 8. Scénario E. La bifurcation juste
 
+![Paris 2100, bifurcation juste](images/paris-05-bifurcation.png)
+
 > **En une phrase.** Le monde a choisi la sobriété et le partage à temps, pas par vertu mais par intelligence collective, et il a tenu le réchauffement autour de +2 °C dans une société plus juste. Le scénario le moins probable au vu des tendances de 2026, et le seul qu'on ait vraiment envie d'habiter. Ce chapitre l'assume : ce n'est pas une prédiction, c'est un pari argumenté.
 
 ## Une note avant d'entrer

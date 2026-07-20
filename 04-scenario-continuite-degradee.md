@@ -1,5 +1,7 @@
 # 4. Scénario A. La continuité dégradée
 
+![Paris 2100, continuité dégradée](images/paris-01-continuite.png)
+
 > **En une phrase.** Le monde ne s'effondre pas et ne bifurque pas : il s'adapte au coup par coup, plus chaud, plus inégal, plus climatisé, autour de +3 °C. C'est la victoire du récit carbo-fossile tempéré par un techno-solutionnisme de rattrapage. Le plus probable si l'on prolonge les tendances de 2026.
 
 ## Vers 2050

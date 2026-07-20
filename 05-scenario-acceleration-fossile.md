@@ -1,5 +1,7 @@
 # 5. Scénario B. L'accélération fossile
 
+![Paris 2100, accélération fossile](images/paris-02-acceleration.png)
+
 > **En une phrase.** Le récit carbo-fossile et le techno-solutionnisme l'emportent franchement : on continue de brûler, on parie que la technologie réparera, et on atteint +4 °C ou plus. C'est le scénario SSP5, la fuite en avant assumée.
 
 ## Vers 2050

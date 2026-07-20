@@ -1,3 +1,5 @@
 recherche/
 PLAN-REDACTION.md
 images/.gitkeep
+gen-images.sh
+gen-images-v2.sh

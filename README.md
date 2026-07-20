@@ -2,6 +2,8 @@
 
 # The World and Paris in 2100
 
+![Paris in 2100, the just-bifurcation scenario](images/paris-05-bifurcation.png)
+
 **Five foresight scenarios, from imposed to chosen. What scientists say, what fiction fears, and a future worth wanting.**
 
 A documented projection of the world and two emblematic cities (Paris, the heat; Miami, the rising seas) at the 2100 horizon. Not a prediction: a map of possible futures, grounded in the most recent data on climate, demographics and economics, and in the views of experts (climatologists, agroclimatologists, hydrologists, engineers, urban planners), disagreements included.
@@ -34,6 +36,33 @@ The document runs deliberately from the darkest to the most desirable, because i
 - **Temperature stabilizes as soon as emissions stop.** No warming "in the pipeline" for centuries: it is never too late.
 - **Before 2050, the scenarios barely diverge.** Adaptation is mandatory for all; what comes after is what gets chosen.
 - **Sea-level rise is locked in for centuries.** It is the one great system that stopping emissions does not rewind.
+
+## Gallery
+
+Generated views of the five scenarios, for Paris and Miami (the images illustrate futures, they do not predict them).
+
+**Paris**
+
+| | |
+|---|---|
+| ![Paris, degraded continuity](images/paris-01-continuite.png) Degraded continuity | ![Paris, fossil acceleration](images/paris-02-acceleration.png) Fossil acceleration |
+| ![Paris, techno-feudalism](images/paris-03-technofeodal.png) Techno-feudalism | ![Paris, fragmentation](images/paris-04-fragmentation.png) Fragmentation |
+| ![Paris, just bifurcation](images/paris-05-bifurcation.png) Just bifurcation | ![Swimmable Seine](images/paris-06-seine-baignade.png) The Seine returned to the body |
+| ![Ring road clearing](images/paris-07-periph-clairiere.png) The ring road as clearing | ![Seine low water](images/transversale-seine-etiage.png) The Seine at low water |
+
+**Miami**
+
+| | |
+|---|---|
+| ![Miami, continuity](images/miami-01-continuite.png) Continuity, on pumps | ![Miami, acceleration](images/miami-02-acceleration.png) The dissolving city |
+| ![Miami, techno-feudalism](images/miami-03-technofeodal.png) Privatized adaptation | ![Everglades chickee](images/miami-04-chickee.png) The amphibious dwelling |
+| ![Amphibious Miami](images/miami-05-amphibie.png) The organized amphibious city | ![Mangroves](images/miami-06-mangrove.png) The mangrove, a living seawall |
+
+**The shift of the living world**
+
+| | |
+|---|---|
+| ![Olive trees near Paris](images/transversale-oliviers-perche.png) Olive and almond trees in the Paris basin | ![Agroecological farm](images/transversale-ferme-agroecolo.png) The post-productivist farm |
 
 ## Method
 
